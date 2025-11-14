@@ -1,0 +1,9 @@
+app_id,review_text,rating,date,user_id
+com.game.puzzle1,"Great game!",5,2025-01-01,u1001
+com.game.puzzle1,"Awesome!!!",5,2025-01-01,u1002
+com.game.puzzle1,"Best ever",5,2025-01-01,u1003
+com.game.puzzle1,"Love it",5,2025-01-02,u1001
+com.shopping.app,"Good app",4,2025-01-05,u2001
+com.shopping.app,"Okay",3,2025-01-06,u2002
+com.game.puzzle2,"Fun",4,2025-01-03,u3001
+com.game.puzzle2,"Nice",4,2025-01-04,u3002
